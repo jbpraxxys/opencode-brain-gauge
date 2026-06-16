@@ -11,23 +11,30 @@ Renders in the OpenCode sidebar showing:
 
 ## Install
 
-### From OpenCode
+This is a **file-based TUI plugin** — it doesn't appear in <kbd>Ctrl</kbd>+<kbd>P</kbd> or `opencode plugin install`. You add it directly to your TUI config.
 
-Press <kbd>ctrl</kbd>+<kbd>p</kbd> → "Install Plugin" → `opencode-brain-gauge`
-
-### From CLI
+### 1. Clone & install deps
 
 ```sh
-opencode plugin --global opencode-brain-gauge
+git clone git@github.com:jbpraxxys/opencode-brain-gauge.git ~/opencode-brain-gauge
+cd ~/opencode-brain-gauge && npm install
 ```
 
-### From tui.json (local file)
+### 2. Add to tui.json
+
+Edit `~/.config/opencode/tui.json` and add the absolute path under `"plugin"`:
 
 ```json
 {
-  "plugin": ["/path/to/opencode-brain-gauge/brain-gauge.tsx"]
+  "plugin": [
+    "/Users/YOU/opencode-brain-gauge/brain-gauge.tsx"
+  ]
 }
 ```
+
+### 3. Restart OpenCode
+
+The gauge appears in the right sidebar. No `Ctrl+P` needed — it loads on startup.
 
 ## Requirements
 
