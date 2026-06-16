@@ -1,0 +1,38 @@
+{
+  "name": "opencode-brain-gauge",
+  "version": "1.0.0",
+  "description": "OpenCode TUI sidebar plugin — live context window usage gauge with progress bar and cost tracking",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jbpraxxys/opencode-brain-gauge.git"
+  },
+  "homepage": "https://github.com/jbpraxxys/opencode-brain-gauge",
+  "exports": {
+    "./tui": "./brain-gauge.tsx"
+  },
+  "files": [
+    "brain-gauge.tsx",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "sidebar",
+    "context",
+    "context-window",
+    "tokens",
+    "progress-bar"
+  ],
+  "license": "MIT",
+  "engines": {
+    "opencode": ">=1.17.0"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.14.0",
+    "@opentui/core": "^0.3.4",
+    "@opentui/solid": "^0.3.4",
+    "solid-js": "^1.9.12"
+  }
+}
